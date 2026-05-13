@@ -3,9 +3,8 @@ import "../css/Home.css";
 import { searchMovies, getPopularMovies } from "../services/api";
 import { useState, useEffect } from "react";
 
-function Home() {
+function Home({ movies, setMovies}) {
     const [searchQuery, setSearchQuery] = useState("");
-    const [movies, setMovies] = useState([]);
     const [error, setError] = useState(null);
     const [loading, setLoading] = useState(true);
     
