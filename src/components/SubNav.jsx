@@ -1,5 +1,6 @@
 // SubNav.jsx
 import { useState, useEffect } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 import "../css/SubNav.css";
 
 const genres = [
@@ -17,11 +18,23 @@ const genres = [
 export default function SubNav({ onMoviesFetched }) {
   const [active, setActive] = useState("latest");
 
+  const navigate = useNavigate();
+  const location = useLocation();
+
   const API_KEY = "24ea286e5768c326905a3b640801a23d";
+
+  // Navigate home first if not already there
+  const goHomeIfNeeded = () => {
+    if (location.pathname !== "/") {
+      navigate("/");
+    }
+  };
 
   // Fetch latest movies
   const fetchLatest = async () => {
     setActive("latest");
+
+    goHomeIfNeeded();
 
     try {
       const response = await fetch(
@@ -44,6 +57,8 @@ export default function SubNav({ onMoviesFetched }) {
   // Fetch movies by genre
   const fetchByGenre = async (genreId, genreName) => {
     setActive(genreName);
+
+    goHomeIfNeeded();
 
     try {
       const response = await fetch(
