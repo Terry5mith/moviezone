@@ -1,0 +1,126 @@
+/* ===== MOVIE DETAILS PAGE ===== */
+h1 {
+    padding-bottom: 1rem;
+}
+
+.movie-details {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    color: white;
+}
+
+.movie-overview {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #d1d1d1;
+    margin-top: 1rem;
+    float:left;
+}
+
+/* ===== TOP SECTION ===== */
+
+.movie-details-top {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+}
+
+/* ===== POSTER ===== */
+
+.movie-details-poster img {
+    width: 320px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== INFO SECTION ===== */
+
+.movie-details-info {
+    flex: 1;
+}
+
+.movie-details-info h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.movie-details-info p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #d1d1d1;
+    margin-bottom: 1rem;
+}
+
+/* ===== META INFO ===== */
+
+.movie-meta {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+    flex-wrap: wrap;
+}
+
+.movie-meta span {
+    background: #1f1f1f;
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    color: #fff;
+}
+
+/* ===== TRAILER SECTION ===== */
+
+.trailer-section {
+    margin-top: 3rem;
+}
+
+.trailer-section h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.trailer-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.trailer-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ===== LOADING ===== */
+
+.loading {
+    text-align: center;
+    padding: 5rem;
+    font-size: 2rem;
+    color: white;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+    .movie-details-top {
+        flex-direction: column;
+    }
+
+    .movie-details-poster img {
+        width: 100%;
+    }
+
+    .movie-details-info h1 {
+        font-size: 2.2rem;
+    }
+}
